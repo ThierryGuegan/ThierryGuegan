@@ -35,7 +35,6 @@ tuning quality models, and writing **CAST extensions** and tooling to fix the ga
 | [**CAST_Log_investigations**](https://github.com/ThierryGuegan/CAST_Log_investigations) | Tooling to investigate CAST analysis logs: timelines, errors and tracebacks, extension versions. |
 | [**CAST_Gatekeeper_validation**](https://github.com/ThierryGuegan/CAST_Gatekeeper_validation) | Validation checks run before a CAST analysis is accepted. |
 | [**CAST_Imaging_Prerequisites**](https://github.com/ThierryGuegan/CAST_Imaging_Prerequisites) | Prerequisites checklist for CAST Imaging installations. |
-| [**com.castsoftware.uc.kyt**](https://github.com/ThierryGuegan/com.castsoftware.uc.kyt) | *Know Your Transactions* — CAST extension for transaction analysis. |
  
 ---
  
