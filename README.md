@@ -10,7 +10,6 @@ You can click the Preview link to take a look at your changes.
 --->
 
 
-
 <h1 align="left">Hi, I'm Thierry Guégan 👋</h1>
  
 <p align="left">
@@ -19,9 +18,7 @@ You can click the Preview link to take a look at your changes.
 </p>
  
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://stackoverflow.com/users/thierry_guegan"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
-</p>
+  <a href="https://www.linkedin.com/in/thierryguegan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></p>
  
 ---
  
@@ -44,7 +41,9 @@ tuning quality models, and writing **CAST extensions** and tooling to fix the ga
 | [**CAST_Conan**](https://github.com/ThierryGuegan/CAST_Conan) | Offline collector that turns a client's Conan/CMake C/C++ build into a validated, portable package for CAST Imaging — strict qualification, SHA-256 manifest, stdlib-only Python with tests and a CI quality gate. |
 | [**CAST_Log_investigations**](https://github.com/ThierryGuegan/CAST_Log_investigations) | Tooling to investigate CAST analysis logs: timelines, errors and tracebacks, extension versions. |
 | [**CAST_Gatekeeper_validation**](https://github.com/ThierryGuegan/CAST_Gatekeeper_validation) | Validation checks run before a CAST analysis is accepted. |
-| [**CAST_Imaging_Prerequisites**](https://github.com/ThierryGuegan/CAST_Imaging_Prerequisites) | Prerequisites checklist for CAST Imaging installations. | 
+| [**CAST_Imaging_Prerequisites**](https://github.com/ThierryGuegan/CAST_Imaging_Prerequisites) | Prerequisites checklist for CAST Imaging installations. |
+| [**com.castsoftware.uc.kyt**](https://github.com/ThierryGuegan/com.castsoftware.uc.kyt) | *Know Your Transactions* — CAST extension for transaction analysis. |
+ 
 ---
  
 ### 🧰 Tech I work with
@@ -65,11 +64,7 @@ tuning quality models, and writing **CAST extensions** and tooling to fix the ga
 </p>
  
 
-
-
-
-
-
+ghjhghjhghjhghjhghjhghjhghjhgh
 
 
 
