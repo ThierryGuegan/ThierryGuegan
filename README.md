@@ -5,8 +5,8 @@
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
-<p align="left">
-  <b>Software intelligence consultant · CAST Imaging / AIP · Python automation</b><br/>
+ <p align="left">
+  <b>Senior Project Manager · CAST Imaging / AIP · Python automation</b><br/>
   📍 Paris, France
 </p>
  
@@ -17,7 +17,7 @@
  
 ### 🔎 What I do
  
-I help organisations understand large, complex application portfolios with **CAST** software intelligence:
+I lead **CAST** software intelligence projects that help organisations understand large, complex application portfolios:
 deploying **CAST Imaging** (including the MCP Server for AI-assisted code exploration), running architecture and quality assessments,
 tuning quality models, and writing **CAST extensions** and tooling to fix the gaps that real-world codebases expose.
  
@@ -56,3 +56,4 @@ tuning quality models, and writing **CAST extensions** and tooling to fix the ga
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=ThierryGuegan&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThierryGuegan&layout=compact&hide_border=true" alt="Top languages"/>
 </p>
+ 
