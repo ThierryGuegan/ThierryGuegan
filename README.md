@@ -21,6 +21,7 @@ I help organisations understand large, complex application portfolios with **CAS
 deploying **CAST Imaging** (including the MCP Server for AI-assisted code exploration), running architecture and quality assessments,
 tuning quality models, and writing **CAST extensions** and tooling to fix the gaps that real-world codebases expose.
  
+- 📋 Managing client projects end to end: kick-offs, planning, stakeholder coordination, follow-up and reporting
 - 🛠️ Building Python tools that make CAST analyses **reproducible, verifiable and faster to troubleshoot**
 - 🧩 Onboarding hard-to-analyse stacks (C/C++ with Conan/CMake, SAP, mainframe, Spring Batch…)
 - 🔐 Interested in application security tooling: secret detection, IaC scanning, SBOMs
@@ -35,7 +36,6 @@ tuning quality models, and writing **CAST extensions** and tooling to fix the ga
 | [**CAST_Log_investigations**](https://github.com/ThierryGuegan/CAST_Log_investigations) | Tooling to investigate CAST analysis logs: timelines, errors and tracebacks, extension versions. |
 | [**CAST_Gatekeeper_validation**](https://github.com/ThierryGuegan/CAST_Gatekeeper_validation) | Validation checks run before a CAST analysis is accepted. |
 | [**CAST_Imaging_Prerequisites**](https://github.com/ThierryGuegan/CAST_Imaging_Prerequisites) | Prerequisites checklist for CAST Imaging installations. |
- 
 ---
  
 ### 🧰 Tech I work with
@@ -43,6 +43,8 @@ tuning quality models, and writing **CAST extensions** and tooling to fix the ga
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,c,postgres,mysql,docker,linux,bash,git,jenkins,aws,gcp&perline=12" alt="Tech stack"/>
 </p>
+ 
+**Project management:** Jira · Confluence · workshop facilitation · steering committees
  
 **Also:** Oracle · SQL · CAST Imaging / AIP Console / Highlight · Neo4j · REST APIs · Excel reporting automation
  
